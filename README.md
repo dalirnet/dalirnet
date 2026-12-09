@@ -2,7 +2,7 @@
 
 Full-stack developer specializing in **Go** and **TypeScript**.
 
-Currently building products at [DiPhyx](https://github.com/diphyx) and [Techy Digital](https://github.com/techydigital-dev).
+Currently building products at [DiPhyx](https://github.com/diphyx).
 
 ## What I work on
 
